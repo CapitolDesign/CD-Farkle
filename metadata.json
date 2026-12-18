@@ -1,0 +1,6 @@
+{
+  "name": "Sandblasted Farkle",
+  "description": "Custom Farkle scorekeeper themed after Sandblasted Signs, built for Android tablets and HDMI casting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
